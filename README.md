@@ -50,9 +50,8 @@ The [notebook](notebooks/telco_churn.ipynb) follows this process:
    - Remove location, identifier, score, and churn-explanation fields that are unsuitable for the modeled target.
 4. Split the data into training and test sets.
 5. Preprocess categorical and numerical features.
-6. Apply SMOTE or SMOTENC to handle class imbalance.
-7. Train and cross-validate four ensemble classifiers.
-8. Compare classification metrics and SHAP feature importance.
+6. Train and cross-validate four ensemble classifiers.
+7. Compare classification metrics and SHAP feature importance.
 
 ## Power BI Dashboard
 
